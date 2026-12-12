@@ -37,3 +37,6 @@ This is an educational simulator. It models a single CPU and assumes integer arr
 
 you can access the live working simulator from this link:
 https://cpu-scheduling-sim-os.netlify.app
+
+<img width="940" height="435" alt="Screenshot 2026-12-12 215452" src="https://github.com/user-attachments/assets/885eae33-66d5-487d-b7b0-63d47cbd0b57" />
+
