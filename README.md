@@ -34,3 +34,6 @@ All times are integer CPU time units.
 
 Project scope
 This is an educational simulator. It models a single CPU and assumes integer arrival and burst times. It does not model context-switch overhead or I/O blocking.
+
+you can access the live working simulator from this link:
+https://cpu-scheduling-sim-os.netlify.app
