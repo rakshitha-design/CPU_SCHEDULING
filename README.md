@@ -39,4 +39,6 @@ you can access the live working simulator from this link:
 https://cpu-scheduling-sim-os.netlify.app
 
 <img width="940" height="435" alt="Screenshot 2026-12-12 215452" src="https://github.com/user-attachments/assets/885eae33-66d5-487d-b7b0-63d47cbd0b57" />
+<img width="938" height="438" alt="Screenshot 2026-12-12 215520" src="https://github.com/user-attachments/assets/3d92d718-55b3-489b-abb5-bcdb8e11e4e8" />
+
 
