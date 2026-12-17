@@ -39,12 +39,11 @@ The simulator supports the following algorithms:
 
 ## 🛠️ Technologies Used
 
-- **HTML5** – Used to structure the application.
-- **CSS3** – Used for styling, layout, and responsive design.
+- **HTML** – Used to structure the application.
+- **CSS** – Used for styling, layout, and responsive design.
 - **JavaScript** – Used to implement scheduling algorithms, simulation logic, calculations, and interactive features.
 - **Netlify** – Used for deploying and hosting the application.
 
-*Note: The live website does not expose its complete source code or framework details. The frontend technologies listed above should be verified against the actual project files before publishing.*
 
 ## 📊 Performance Metrics
 
@@ -64,21 +63,6 @@ The main objective of this project is to provide a practical understanding of CP
 
 Instead of simply learning definitions and formulas, students can experiment with different processes, observe their execution, and understand how scheduling algorithms affect CPU performance.
 
-## 🚀 Getting Started
-
-To run the project locally:
-
-1. Clone the repository:
-
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
-
-2. Open the downloaded project folder.
-
-3. Open `index.html` in your browser.
-
-4. Start adding processes and exploring the different scheduling algorithms.
 
 ## 💡 What I Learned
 
@@ -86,7 +70,6 @@ Working on this project helped me understand:
 
 - Practical implementation of Operating System concepts.
 - How different CPU scheduling algorithms work.
-- JavaScript logic and interactive web development.
 - Process execution and performance calculations.
 - Visualizing complex concepts through a user-friendly interface.
 - Deploying a web application using Netlify.
@@ -95,7 +78,7 @@ Working on this project helped me understand:
 
 This project was a great learning experience and an opportunity to connect theoretical Operating System concepts with practical implementation.
 
-I hope this simulator makes learning CPU scheduling a little easier and more interesting for other students as well!
+Hope this simulator makes learning CPU scheduling a little easier and more interesting for other students as well!
 
 **Thanks for checking out my project!** ⭐
 
